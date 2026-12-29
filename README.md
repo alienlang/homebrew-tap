@@ -1,13 +1,17 @@
 # Alien Homebrew Tap
 
-This tap packages the [Alien compiler, script runner and formatter](https://github.com/alienlang/alien) for Apple Silicon Macs and Linux on x86-64 or ARM64. On macOS, use macOS 14 or later with the Xcode Command Line Tools.
+This tap packages the [Alien compiler, script runner and formatter](https://github.com/alienlang/alien) and the [alien-harness multi-agent coding harness](https://github.com/alienlang/alien-harness) for Apple Silicon Macs and Linux on x86-64 or ARM64. On macOS, use macOS 14 or later with the Xcode Command Line Tools.
 
-[Formula/alien.rb](Formula/alien.rb) selects a prebuilt toolchain from the [official releases](https://github.com/alienlang/alien/releases). Its SHA-256 checksums come from the release's `SHA256SUMS.txt` file. Homebrew keeps the bundled library beside the tools in `libexec`.
+- [Formula/alien.rb](Formula/alien.rb) selects a prebuilt toolchain from the [Alien releases](https://github.com/alienlang/alien/releases).
+- [Formula/alien-harness.rb](Formula/alien-harness.rb) selects a prebuilt static binary from the [alien-harness releases](https://github.com/alienlang/alien-harness/releases).
+
+All SHA-256 checksums come from each release's `SHA256SUMS.txt` file. Homebrew keeps bundled files in `libexec` and symlinks executables into `bin`.
 
 ## Usage
 
 ```sh
 brew install alienlang/tap/alien
+brew install alienlang/tap/alien-harness
 ```
 
 ## Repository Guardrails and Verification
