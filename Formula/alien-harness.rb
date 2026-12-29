@@ -1,18 +1,18 @@
 class AlienHarness < Formula
   desc "Supervised multi-agent coding harness in Pure Alien"
   homepage "https://github.com/alienlang/alien-harness"
-  version "0.6.0"
+  version "0.7.2"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arch == :arm64
-    url "https://github.com/alienlang/alien-harness/releases/download/v0.6.0/alien-harness-darwin-arm64.tar.gz"
-    sha256 "13b2931420dad1b7b753172a6ad606803e3d5751b49b8a9bcec3f48b5e28eba1"
+    url "https://github.com/alienlang/alien-harness/releases/download/v0.7.2/alien-harness-darwin-arm64.tar.gz"
+    sha256 "506e40a1aa0f7dea65cb540f5f67575901688825c9f747c11d806f0e6f3c1b0c"
   elsif OS.linux? && Hardware::CPU.arch == :x86_64
-    url "https://github.com/alienlang/alien-harness/releases/download/v0.6.0/alien-harness-linux-x86_64.tar.gz"
-    sha256 "9214df2dec714f88d7c7c64dfac2cbe21be7a875c7689a959b3470fb6f602b46"
+    url "https://github.com/alienlang/alien-harness/releases/download/v0.7.2/alien-harness-linux-x86_64.tar.gz"
+    sha256 "9e08b24aba02c5ee4442d8636dcecce193227a3280fbc1c3c60ba69e194964ef"
   elsif OS.linux? && Hardware::CPU.arch == :arm64
-    url "https://github.com/alienlang/alien-harness/releases/download/v0.6.0/alien-harness-linux-aarch64.tar.gz"
-    sha256 "0409fa7770613c0e1c610634e3cd664321775772aa27895303e523df9578d7cc"
+    url "https://github.com/alienlang/alien-harness/releases/download/v0.7.2/alien-harness-linux-aarch64.tar.gz"
+    sha256 "120b8c155e134f0921724c358f4c1c460b4ece46f7a459ba8d2be67da3236dc7"
   else
     odie "alien-harness requires Apple Silicon macOS or x86_64/ARM64 Linux"
   end
