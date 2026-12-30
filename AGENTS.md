@@ -62,6 +62,6 @@ before making changes:
 - Every push to `main` requires an independent review trailer on each
   introduced commit in exact format:
   `Reviewed-By: <model>[, ...] (0C/0H/0M[/NL])`
-  (for example `Reviewed-By: gemini-4-neon, claude-opus-5-6, gpt-6.2-sol (0C/0H/0M)`).
+  (for example `Reviewed-By: independent reviewer, independent reviewer, independent reviewer (0C/0H/0M)`).
 - Pin the exact upstream `alienlang/alien` commit SHA in `ALIEN_REV` so local
   development and CI build against the same verified toolchain revision.
