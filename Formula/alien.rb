@@ -1,18 +1,18 @@
 class Alien < Formula
   desc "Alien compiler, script runner and formatter"
   homepage "https://github.com/alienlang/alien"
-  version "0.1.0"
+  version "0.1.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   if OS.mac? && Hardware::CPU.arch == :arm64
-    url "https://github.com/alienlang/alien/releases/download/v0.1.0/alien-darwin-arm64.tar.gz"
-    sha256 "e2c104b125a59862864d9eb95dff44890ed91425a1194cb9d85f8361033a2c36"
+    url "https://github.com/alienlang/alien/releases/download/v0.1.2/alien-darwin-arm64.tar.gz"
+    sha256 "66331e6d8ed34155c2f110b0856ccac6b2a218a751e6abf4a5ad84d17a05be07"
   elsif OS.linux? && Hardware::CPU.arch == :x86_64
-    url "https://github.com/alienlang/alien/releases/download/v0.1.0/alien-linux-x86_64.tar.gz"
-    sha256 "ca0ea4e080629a976ff5bd6c45430b612645f03e7d70b10c3e3da1799a8c30d8"
+    url "https://github.com/alienlang/alien/releases/download/v0.1.2/alien-linux-x86_64.tar.gz"
+    sha256 "42a36bc6ee2b3e0099255f48d0d9433597ab3711a5af30bb559634a6285f7323"
   elsif OS.linux? && Hardware::CPU.arch == :arm64
-    url "https://github.com/alienlang/alien/releases/download/v0.1.0/alien-linux-aarch64.tar.gz"
-    sha256 "98f40241e404b7ccefe373567fd803cdf6866932519466e9acc084757109a2ee"
+    url "https://github.com/alienlang/alien/releases/download/v0.1.2/alien-linux-aarch64.tar.gz"
+    sha256 "1dc10fdd7be8af1e7db7018e7bfeab6d1e427a5f3c7b406b81ec15baeb76c4e9"
   else
     odie "Alien requires Apple Silicon macOS or x86_64/ARM64 Linux"
   end
