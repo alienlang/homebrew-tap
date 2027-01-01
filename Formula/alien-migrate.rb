@@ -1,18 +1,18 @@
 class AlienMigrate < Formula
   desc "Zero-C Python (abi3), Node.js (N-API), and WebAssembly migration tool in Pure Alien"
   homepage "https://github.com/alienlang/alien-migrate"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arch == :arm64
-    url "https://github.com/alienlang/alien-migrate/releases/download/v0.7.0/alien-migrate-darwin-arm64.tar.gz"
-    sha256 "103c64647502993e5c680ea48f35dc4d876b734fb42174aa701c9979da7bd057"
+    url "https://github.com/alienlang/alien-migrate/releases/download/v0.8.0/alien-migrate-darwin-arm64.tar.gz"
+    sha256 "39a1063f0da53d636d0ea4dc88fa17d6197d94a5eb701996312d94e14ca713ec"
   elsif OS.linux? && Hardware::CPU.arch == :x86_64
-    url "https://github.com/alienlang/alien-migrate/releases/download/v0.7.0/alien-migrate-linux-x86_64.tar.gz"
-    sha256 "8dd5130e423ff36240c65076c3ffb064c2b3ec8b3e67ba48eb13bff6c05e52dc"
+    url "https://github.com/alienlang/alien-migrate/releases/download/v0.8.0/alien-migrate-linux-x86_64.tar.gz"
+    sha256 "0551f6ac847d05edd536ffd8f31c3d5aa9c2a077271d48a87ac79ad5a49bfc2e"
   elsif OS.linux? && Hardware::CPU.arch == :arm64
-    url "https://github.com/alienlang/alien-migrate/releases/download/v0.7.0/alien-migrate-linux-aarch64.tar.gz"
-    sha256 "d6fb16334293040c1f63786d6291e97c9641ffb0d735530830bce105c6e55da5"
+    url "https://github.com/alienlang/alien-migrate/releases/download/v0.8.0/alien-migrate-linux-aarch64.tar.gz"
+    sha256 "cea793c1d4084d5c0b92e5e7f04c151116ae4326a88e13205f5e33a7b54826e7"
   else
     odie "alien-migrate requires Apple Silicon macOS or x86_64/ARM64 Linux"
   end
